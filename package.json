@@ -1,5 +1,5 @@
 {
-  "name": "site",
+  "name": "imperator",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amirchanachev/site.git"
+    "url": "git+https://github.com/amirchanachev/imperator.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/amirchanachev/site/issues"
+    "url": "https://github.com/amirchanachev/imperator/issues"
   },
-  "homepage": "https://github.com/amirchanachev/site#readme",
+  "homepage": "https://github.com/amirchanachev/imperator#readme",
   "dependencies": {
     "playwright": "^1.65.2"
   }
