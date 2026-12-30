@@ -8,16 +8,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/amirchanachev/imperator.git"
+    "url": "git+https://github.com/amirchanachev/Imperator.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/amirchanachev/imperator/issues"
+    "url": "https://github.com/amirchanachev/Imperator/issues"
   },
-  "homepage": "https://github.com/amirchanachev/imperator#readme",
+  "homepage": "https://github.com/amirchanachev/Imperator#readme",
   "dependencies": {
     "playwright": "^1.65.2"
   }
